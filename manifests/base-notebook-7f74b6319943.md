@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-02T15:42:47Z
+* Build datetime: 2021-10-04T03:42:36Z
 * Docker image: hoo0681/base-notebook:7f74b6319943
 * Docker image size: 3.82GB
 * Git commit SHA: [7f74b6319943850be291a1ed9136cf21266229bc](https://github.com/jupyter/docker-stacks/commit/7f74b6319943850be291a1ed9136cf21266229bc)
@@ -141,7 +141,7 @@ libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-ng              11.2.0               he4da1e4_9    conda-forge
 libuv                     1.41.1               h7f98852_0    conda-forge
 libxml2                   2.9.12               h72842e0_0    conda-forge
-libzlib                   1.2.11            h36c2ea0_1012    conda-forge
+libzlib                   1.2.11            h36c2ea0_1013    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mako                      1.1.5              pyhd8ed1ab_0    conda-forge
@@ -175,7 +175,7 @@ pycparser                 2.20               pyh9f0ad1d_2    conda-forge
 pycurl                    7.44.1           py39h72e3413_0    conda-forge
 pygments                  2.10.0             pyhd8ed1ab_0    conda-forge
 pyjwt                     2.1.0              pyhd8ed1ab_0    conda-forge
-pyopenssl                 20.0.1             pyhd8ed1ab_0    conda-forge
+pyopenssl                 21.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 2.4.7              pyh9f0ad1d_0    conda-forge
 pyrsistent                0.17.3           py39h3811e60_2    conda-forge
 pysocks                   1.7.1            py39hf3d152e_3    conda-forge
@@ -214,8 +214,8 @@ wheel                     0.37.0             pyhd8ed1ab_1    conda-forge
 xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h516909a_0    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zipp                      3.5.0              pyhd8ed1ab_0    conda-forge
-zlib                      1.2.11            h36c2ea0_1012    conda-forge
+zipp                      3.6.0              pyhd8ed1ab_0    conda-forge
+zlib                      1.2.11            h36c2ea0_1013    conda-forge
 zstd                      1.5.0                ha95c52a_0    conda-forge
 ```
 
