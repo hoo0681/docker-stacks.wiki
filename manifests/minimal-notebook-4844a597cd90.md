@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-06T08:33:03Z
+* Build datetime: 2021-10-11T04:26:46Z
 * Docker image: hoo0681/minimal-notebook:4844a597cd90
 * Docker image size: 4.72GB
 * Git commit SHA: [4844a597cd9029e42fe28922d963806ccc838f8d](https://github.com/jupyter/docker-stacks/commit/4844a597cd9029e42fe28922d963806ccc838f8d)
@@ -88,8 +88,8 @@ blinker                   1.4                        py_1    conda-forge
 brotlipy                  0.7.0           py39h3811e60_1001    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
 c-ares                    1.17.2               h7f98852_0    conda-forge
-ca-certificates           2021.5.30            ha878542_0    conda-forge
-certifi                   2021.5.30        py39hf3d152e_0    conda-forge
+ca-certificates           2021.10.8            ha878542_0    conda-forge
+certifi                   2021.10.8        py39hf3d152e_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.14.6           py39h4bc2ebd_1    conda-forge
 chardet                   4.0.0            py39hf3d152e_1    conda-forge
@@ -125,7 +125,7 @@ jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                1.4.2            py39hf3d152e_0    conda-forge
 jupyterhub-base           1.4.2            py39hf3d152e_0    conda-forge
 jupyterlab                3.1.14             pyhd8ed1ab_0    conda-forge
-jupyterlab-git            0.32.4             pyhd8ed1ab_0    conda-forge
+jupyterlab-git            0.33.0             pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.1.2              pyh9f0ad1d_0    conda-forge
 jupyterlab_server         2.8.2              pyhd8ed1ab_0    conda-forge
 krb5                      1.19.2               hcc1bbae_2    conda-forge
@@ -599,7 +599,7 @@ texlive-plain-generic/now 2019.202000218-1 all [installed,local]
 texlive-xetex/now 2019.20200218-1 all [installed,local]
 tini/now 0.18.0-1 amd64 [installed,local]
 tipa/now 2:1.3-20 all [installed,local]
-tzdata/now 2021a-0ubuntu0.20.04 all [installed,local]
+tzdata/now 2021a-2ubuntu0.20.04 all [installed,local]
 ubuntu-keyring/now 2020.02.11.4 all [installed,local]
 ubuntu-mono/now 19.04-0ubuntu3 all [installed,local]
 ucf/now 3.0038+nmu1 all [installed,local]
