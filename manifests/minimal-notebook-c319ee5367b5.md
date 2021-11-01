@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-25T04:03:28Z
+* Build datetime: 2021-11-01T03:55:50Z
 * Docker image: hoo0681/minimal-notebook:c319ee5367b5
 * Docker image size: 4.72GB
 * Git commit SHA: [c319ee5367b5a5c1f046b7d84cacd87e0273e37b](https://github.com/jupyter/docker-stacks/commit/c319ee5367b5a5c1f046b7d84cacd87e0273e37b)
@@ -75,7 +75,7 @@ Python 3.9.7
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
 alembic                   1.7.4              pyhd8ed1ab_0    conda-forge
-anyio                     3.3.3            py39hf3d152e_0    conda-forge
+anyio                     3.3.4            py39hf3d152e_0    conda-forge
 argon2-cffi               21.1.0           py39h3811e60_0    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     21.2.0             pyhd8ed1ab_0    conda-forge
@@ -109,14 +109,14 @@ greenlet                  1.1.2            py39he80948d_0    conda-forge
 icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 importlib-metadata        4.8.1            py39hf3d152e_0    conda-forge
-importlib_resources       5.2.3              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.1            py39hef51801_0    conda-forge
+importlib_resources       5.3.0              pyhd8ed1ab_0    conda-forge
+ipykernel                 6.4.2            py39hef51801_0    conda-forge
 ipython                   7.28.0           py39hef51801_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.0           py39hf3d152e_2    conda-forge
 jinja2                    3.0.2              pyhd8ed1ab_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.1.0              pyhd8ed1ab_0    conda-forge
+jsonschema                4.1.2              pyhd8ed1ab_0    conda-forge
 jupyter-server-mathjax    0.2.3              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.0.6              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.8.1            py39hf3d152e_0    conda-forge
@@ -124,7 +124,7 @@ jupyter_server            1.11.1             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                1.4.2            py39hf3d152e_0    conda-forge
 jupyterhub-base           1.4.2            py39hf3d152e_0    conda-forge
-jupyterlab                3.2.0              pyhd8ed1ab_0    conda-forge
+jupyterlab                3.2.1              pyhd8ed1ab_0    conda-forge
 jupyterlab-git            0.33.0             pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.1.2              pyh9f0ad1d_0    conda-forge
 jupyterlab_server         2.8.2              pyhd8ed1ab_0    conda-forge
@@ -156,12 +156,12 @@ mistune                   0.8.4           py39h3811e60_1004    conda-forge
 nbclassic                 0.3.2              pyhd8ed1ab_0    conda-forge
 nbclient                  0.5.4              pyhd8ed1ab_0    conda-forge
 nbconvert                 6.2.0            py39hf3d152e_0    conda-forge
-nbdime                    3.1.0              pyhd8ed1ab_0    conda-forge
+nbdime                    3.1.1              pyhd8ed1ab_0    conda-forge
 nbformat                  5.1.3              pyhd8ed1ab_0    conda-forge
 ncurses                   6.2                  h58526e2_4    conda-forge
 nest-asyncio              1.5.1              pyhd8ed1ab_0    conda-forge
 nodejs                    15.14.0              h92b4a50_0    conda-forge
-notebook                  6.4.4              pyha770c72_0    conda-forge
+notebook                  6.4.5              pyha770c72_0    conda-forge
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
 openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
@@ -171,9 +171,9 @@ pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parso                     0.8.2              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
-pip                       21.3               pyhd8ed1ab_0    conda-forge
+pip                       21.3.1             pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
-prompt-toolkit            3.0.20             pyha770c72_0    conda-forge
+prompt-toolkit            3.0.21             pyha770c72_0    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pycosat                   0.6.3           py39h3811e60_1006    conda-forge
 pycparser                 2.20               pyh9f0ad1d_2    conda-forge
@@ -203,7 +203,7 @@ setuptools                58.2.0           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 smmap                     3.0.5              pyh44b312d_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_1    conda-forge
-sqlalchemy                1.4.25           py39h3811e60_0    conda-forge
+sqlalchemy                1.4.26           py39h3811e60_0    conda-forge
 sqlite                    3.36.0               h9cd32fc_2    conda-forge
 terminado                 0.12.1           py39hf3d152e_0    conda-forge
 testpath                  0.5.0              pyhd8ed1ab_0    conda-forge
@@ -212,7 +212,7 @@ tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.3             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.0              pyhd8ed1ab_0    conda-forge
 typing_extensions         3.10.0.2           pyha770c72_0    conda-forge
-tzdata                    2021d                he74cb21_0    conda-forge
+tzdata                    2021e                he74cb21_0    conda-forge
 urllib3                   1.26.7             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
 webencodings              0.5.1                      py_1    conda-forge
@@ -239,9 +239,9 @@ apt/now 2.0.6 amd64 [installed,local]
 base-files/now 11ubuntu5.4 amd64 [installed,local]
 base-passwd/now 3.5.47 amd64 [installed,local]
 bash/now 5.0-6ubuntu1.1 amd64 [installed,local]
-binutils-common/now 2.34-6ubuntu1.1 amd64 [installed,local]
-binutils-x86-64-linux-gnu/now 2.34-6ubuntu1.1 amd64 [installed,local]
-binutils/now 2.34-6ubuntu1.1 amd64 [installed,local]
+binutils-common/now 2.34-6ubuntu1.3 amd64 [installed,local]
+binutils-x86-64-linux-gnu/now 2.34-6ubuntu1.3 amd64 [installed,local]
+binutils/now 2.34-6ubuntu1.3 amd64 [installed,local]
 bsdutils/now 1:2.34-0.1ubuntu9.1 amd64 [installed,local]
 build-essential/now 12.8ubuntu1.1 amd64 [installed,local]
 bzip2/now 1.0.8-2 amd64 [installed,local]
@@ -316,7 +316,7 @@ libaudit1/now 1:2.8.5-2ubuntu6 amd64 [installed,local]
 libavahi-client3/now 0.7-4ubuntu7.1 amd64 [installed,local]
 libavahi-common-data/now 0.7-4ubuntu7.1 amd64 [installed,local]
 libavahi-common3/now 0.7-4ubuntu7.1 amd64 [installed,local]
-libbinutils/now 2.34-6ubuntu1.1 amd64 [installed,local]
+libbinutils/now 2.34-6ubuntu1.3 amd64 [installed,local]
 libblkid1/now 2.34-0.1ubuntu9.1 amd64 [installed,local]
 libbrotli1/now 1.0.7-6ubuntu0.1 amd64 [installed,local]
 libbsd0/now 0.10.0-1 amd64 [installed,local]
@@ -337,8 +337,8 @@ libcommons-logging-java/now 1.2-2 all [installed,local]
 libcommons-parent-java/now 43-1 all [installed,local]
 libcrypt-dev/now 1:4.4.10-10ubuntu4 amd64 [installed,local]
 libcrypt1/now 1:4.4.10-10ubuntu4 amd64 [installed,local]
-libctf-nobfd0/now 2.34-6ubuntu1.1 amd64 [installed,local]
-libctf0/now 2.34-6ubuntu1.1 amd64 [installed,local]
+libctf-nobfd0/now 2.34-6ubuntu1.3 amd64 [installed,local]
+libctf0/now 2.34-6ubuntu1.3 amd64 [installed,local]
 libcublas-11-2/now 11.4.1.1043-1 amd64 [installed,local]
 libcudnn8/now 8.1.1.33-1+cuda11.2 amd64 [installed,local]
 libcufft-11-2/now 10.4.1.152-1 amd64 [installed,local]
@@ -599,7 +599,7 @@ texlive-plain-generic/now 2019.202000218-1 all [installed,local]
 texlive-xetex/now 2019.20200218-1 all [installed,local]
 tini/now 0.18.0-1 amd64 [installed,local]
 tipa/now 2:1.3-20 all [installed,local]
-tzdata/now 2021a-2ubuntu0.20.04 all [installed,local]
+tzdata/now 2021e-0ubuntu0.20.04 all [installed,local]
 ubuntu-keyring/now 2020.02.11.4 all [installed,local]
 ubuntu-mono/now 19.04-0ubuntu3 all [installed,local]
 ucf/now 3.0038+nmu1 all [installed,local]
