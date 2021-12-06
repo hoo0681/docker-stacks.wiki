@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-29T04:06:46Z
+* Build datetime: 2021-12-06T04:04:02Z
 * Docker image: hoo0681/minimal-notebook:c319ee5367b5
 * Docker image size: 4.73GB
 * Git commit SHA: [c319ee5367b5a5c1f046b7d84cacd87e0273e37b](https://github.com/jupyter/docker-stacks/commit/c319ee5367b5a5c1f046b7d84cacd87e0273e37b)
@@ -212,7 +212,7 @@ tk                        8.6.11               h27826a3_1    conda-forge
 tornado                   6.1              py39h3811e60_2    conda-forge
 tqdm                      4.62.3             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.1              pyhd8ed1ab_0    conda-forge
-typing_extensions         4.0.0              pyha770c72_0    conda-forge
+typing_extensions         4.0.1              pyha770c72_0    conda-forge
 tzdata                    2021e                he74cb21_0    conda-forge
 urllib3                   1.26.7             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
@@ -438,7 +438,7 @@ libnghttp2-14/now 1.40.0-1build1 amd64 [installed,local]
 libnpp-11-2/now 11.3.2.152-1 amd64 [installed,local]
 libnpth0/now 1.6-1 amd64 [installed,local]
 libnspr4/now 2:4.25-1 amd64 [installed,local]
-libnss3/now 2:3.49.1-1ubuntu1.5 amd64 [installed,local]
+libnss3/now 2:3.49.1-1ubuntu1.6 amd64 [installed,local]
 libnvjpeg-11-2/now 11.4.0.152-1 amd64 [installed,local]
 libopenjp2-7/now 2.3.1-1ubuntu4.20.04.1 amd64 [installed,local]
 libp11-kit0/now 0.23.20-1ubuntu0.1 amd64 [installed,local]
@@ -546,7 +546,7 @@ libxslt1.1/now 1.1.34-4 amd64 [installed,local]
 libxt6/now 1:1.1.5-1 amd64 [installed,local]
 libzstd1/now 1.4.4+dfsg-3ubuntu0.1 amd64 [installed,local]
 libzzip-0-13/now 0.13.62-3.2ubuntu1 amd64 [installed,local]
-linux-libc-dev/now 5.4.0-90.101 amd64 [installed,local]
+linux-libc-dev/now 5.4.0-91.102 amd64 [installed,local]
 lmodern/now 2.004.5-6 all [installed,local]
 locales/now 2.31-0ubuntu9.2 all [installed,local]
 login/now 1:4.8.1-1ubuntu5.20.04.1 amd64 [installed,local]
